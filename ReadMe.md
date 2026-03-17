@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 I AM A PASSIONATE FULL-STACK DEVELOPER EXPERIENCED IN BUILDING SCALABLE WEB APPLICATIONS AND AI-POWERED TOOLS USING MODERN TECHNOLOGIES. I LOVE SOLVING REAL-WORLD PROBLEMS THROUGH CLEAN, EFFICIENT, AND USER-FRIENDLY SYSTEMS.<br><br>🔥 STRONG IN REACT, NODE.JS, EXPRESS, SQL & MONGO DB <br><br>🧠 GOOD KNOWLEDGE OF DATA STRUCTURES & ALGORITHMS<br><br>⚡ EXPERIENCE WITH REAL-WORLD DEPLOYMENT & LIVE SYSTEMS<br><br>🤖 INTERESTED IN AI/ML AND AUTOMATION
 
 
@@ -11,12 +11,6 @@ I AM A PASSIONATE FULL-STACK DEVELOPER EXPERIENCED IN BUILDING SCALABLE WEB APPL
 ![](https://github-readme-stats.vercel.app/api?username=SUBHAZIT&theme=transparent&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=SUBHAZIT&theme=transparent&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=SUBHAZIT&theme=transparent&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=SUBHAZIT&limit=5&theme=transparent&combine_all_yearly_contributions=true)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=SUBHAZIT&icon=0&color=0)](https://visitcount.itsvg.in)
